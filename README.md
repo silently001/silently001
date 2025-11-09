@@ -1,7 +1,7 @@
 
 <!-- Banner usado -->
 
-<img width="1000" height="350" src="https://cdn.discordapp.com/attachments/1249946367632347207/1417711544543871046/negresco.png?ex=68cb7a44&is=68ca28c4&hm=eb15dfabbd88ed97c06eb746ad891e3f9e6ed2678a15fa13b058965e8f766459"/>
+<img width="1000" height="350" src="https://media.discordapp.net/attachments/1249946367632347207/1437125625289642126/download_1.gif?ex=69121b09&is=6910c989&hm=6cc153c64b291648658cb450e7b6c21070f6a5cf7c18e9a9e13ea94c35edcc3c&=&width=750&height=360"/>
 
 
 <!-- Apresentação -->
